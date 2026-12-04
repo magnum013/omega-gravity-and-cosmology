@@ -1,0 +1,31 @@
+{
+  "title": "Replication Package and Bayesian Model Selection Pipeline for SPARC Galaxies: Baryonic Radial Acceleration Relation versus Lambda-CDM NFW Dark Matter Halos",
+  "description": "<p>This replication package provides the complete data, analysis pipeline, automated validation scripts, and LaTeX manuscript files for the empirical Bayesian model selection audit between the Radial Acceleration Relation (RAR) and Navarro&ndash;Frenk&ndash;White (NFW) dark matter halos across the SPARC database (153 galaxies, 3,069 radial data points; Lelli et al. 2016).</p><p>Evaluating both frameworks under an identical Gaussian likelihood incorporating empirical interstellar gas turbulence (&sigma;<sub>int</sub> &isin; [8.8, 11.5] km/s; 21 cm H I spectroscopy), the analysis evaluates two distinct parameterizations: (1) The standard literature benchmark (k=459 free parameters; Li et al. 2020) where Occam's parsimony penalty decisively favours the 1-parameter baryonic model (&Delta;BIC = +223.84 to +976.91); and (2) The restricted benchmark (k=306 parameters) exhibiting sensitivity to gas dispersion.</p><p>A symmetric boundary audit demonstrates that unconstrained NFW suffers severe stellar-disk suppression in 34.6% of galaxies and cusp-core flattening in 7.2%.</p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Fernandes, Luan Borges",
+      "affiliation": "Ocean Systems Research Division / Projeto Ômega, Natal, RN, Brazil"
+    }
+  ],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "SPARC database",
+    "galaxy rotation curves",
+    "Bayesian Information Criterion",
+    "Occam's razor",
+    "Radial Acceleration Relation",
+    "dark matter halos",
+    "Navarro-Frenk-White profile",
+    "reproducible research",
+    "astrophysics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22698535",
+      "relation": "references",
+      "resource_type": "preprint"
+    }
+  ]
+}

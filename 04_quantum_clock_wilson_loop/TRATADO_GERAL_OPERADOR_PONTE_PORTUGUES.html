@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Tratado Geral do Operador Ponte: Da Dupla Fenda aos Relógios Relacionais e Cosmologia</title>
+<style>
+  @page {
+    size: A4;
+    margin: 1.6cm 1.8cm 1.6cm 1.8cm;
+    @top-right {
+      content: "PROJETO ÔMEGA — TRATADO DO OPERADOR PONTE";
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 7.5pt;
+      color: #0d3b66;
+      letter-spacing: 1px;
+    }
+    @bottom-center {
+      content: "— " counter(page) " —";
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 8.5pt;
+      color: #555;
+    }
+  }
+
+  body {
+    font-family: 'Times New Roman', Times, 'Liberation Serif', serif;
+    font-size: 9.7pt;
+    line-height: 1.48;
+    color: #1a1a1a;
+    background-color: #ffffff;
+    text-align: justify;
+    margin: 0;
+    padding: 0;
+  }
+
+  .page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+
+  /* CAPA NOBRE */
+  .cover-page {
+    min-height: 940px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 3px double #0d3b66;
+    padding: 36px 30px;
+    box-sizing: border-box;
+    text-align: center;
+    background: radial-gradient(circle at center, #ffffff 0%, #fbfaf7 100%);
+  }
+
+  .cover-header {
+    border-bottom: 2px solid #c5a059;
+    padding-bottom: 12px;
+  }
+
+  .cover-emblem {
+    font-size: 34pt;
+    color: #0d3b66;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-family: 'Cambria Math', 'Times New Roman', serif;
+  }
+
+  .cover-inst {
+    font-size: 9pt;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #0d3b66;
+    font-weight: bold;
+    margin: 0;
+  }
+
+  .cover-div {
+    font-size: 7.8pt;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #c5a059;
+    font-weight: bold;
+    margin-top: 4px;
+  }
+
+  .cover-body {
+    margin: auto 0;
+    padding: 24px 0;
+  }
+
+  .cover-title-label {
+    font-size: 8.5pt;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #666;
+    margin-bottom: 10px;
+  }
+
+  .cover-title {
+    font-size: 21pt;
+    color: #0d3b66;
+    font-weight: bold;
+    line-height: 1.25;
+    letter-spacing: 0.5px;
+    margin: 10px 0;
+    text-transform: uppercase;
+  }
+
+  .cover-gold-bar {
+    width: 90px;
+    height: 3px;
+    background-color: #c5a059;
+    margin: 16px auto;
+  }
+
+  .cover-subtitle {
+    font-size: 11pt;
+    color: #333;
+    font-style: italic;
+    line-height: 1.42;
+    max-width: 580px;
+    margin: 0 auto;
+  }
+
+  .cover-zenodo-box {
+    margin: 24px auto 10px auto;
+    max-width: 540px;
+    border: 1px solid #d0d7de;
+    border-left: 4px solid #0d3b66;
+    background-color: #f6f8fa;
+    padding: 10px 16px;
+    font-size: 8.5pt;
+    color: #24292f;
+    text-align: left;
+    line-height: 1.4;
+  }
+
+  .cover-footer {
+    border-top: 1px solid #c5a059;
+    padding-top: 14px;
+  }
+
+  .cover-author {
+    font-size: 12pt;
+    font-weight: bold;
+    color: #0d3b66;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .cover-author-title {
+    font-size: 8.5pt;
+    color: #555;
+    margin-top: 2px;
+  }
+
+  .cover-date {
+    font-size: 8pt;
+    color: #777;
+    margin-top: 6px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+
+  /* ESTILOS DE CORPO E CAPÍTULOS */
+  h1.part-title {
+    font-size: 13.5pt;
+    color: #0d3b66;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #c5a059;
+    padding-bottom: 4px;
+    margin-top: 16px;
+    margin-bottom: 12px;
+    text-align: left;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  h2.section-title {
+    font-size: 10.8pt;
+    color: #0d3b66;
+    border-left: 3.5px solid #c5a059;
+    padding-left: 8px;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  h3.subsection-title {
+    font-size: 9.8pt;
+    color: #2b4c6f;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  p {
+    margin-top: 0;
+    margin-bottom: 8px;
+    text-indent: 1.4em;
+  }
+
+  p.no-indent {
+    text-indent: 0;
+  }
+
+  /* CAIXAS DE DESTAQUE / PROPOSIÇÕES */
+  .callout-box {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid #0d3b66;
+    padding: 9px 13px;
+    margin: 10px 0;
+    font-size: 9.1pt;
+    line-height: 1.44;
+    border-radius: 2px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .callout-box.gold {
+    background-color: #fffdfa;
+    border: 1px solid #f1e4cb;
+    border-left: 4px solid #c5a059;
+  }
+
+  .callout-title {
+    font-weight: bold;
+    color: #0d3b66;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    font-size: 8pt;
+    letter-spacing: 0.8px;
+  }
+
+  /* FORMATAÇÃO MATEMÁTICA */
+  .math-block {
+    text-align: center;
+    margin: 8px 0;
+    padding: 6px 10px;
+    background-color: #fdfefe;
+    border-top: 1px solid #edf2f7;
+    border-bottom: 1px solid #edf2f7;
+    font-family: 'Times New Roman', 'Cambria Math', serif;
+    font-size: 10.2pt;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .math-tag {
+    float: right;
+    font-style: normal;
+    color: #64748b;
+    font-size: 8.5pt;
+  }
+
+  .math {
+    font-family: 'Times New Roman', 'Cambria Math', serif;
+    font-style: italic;
+  }
+
+  .math-up {
+    font-style: normal;
+  }
+
+  .bb {
+    font-family: 'Cambria Math', 'Times New Roman', serif;
+    font-weight: bold;
+  }
+
+  /* TABELAS */
+  table.comp-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    font-size: 7.9pt;
+    line-height: 1.34;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  table.comp-table th {
+    background-color: #0d3b66;
+    color: #ffffff;
+    padding: 6px 8px;
+    border: 1px solid #0d3b66;
+    text-align: left;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  table.comp-table td {
+    padding: 5px 7px;
+    border: 1px solid #dcd7ce;
+    vertical-align: top;
+  }
+
+  table.comp-table tr:nth-child(even) {
+    background-color: #f8fafc;
+  }
+
+  table.comp-table tr.highlight-row {
+    background-color: #fef9ed;
+    font-weight: 500;
+  }
+
+  /* TERMO DE CERTIFICAÇÃO */
+  .sovereign-seal {
+    border: 2px solid #0d3b66;
+    background-color: #fcfdfe;
+    padding: 16px 20px;
+    margin-top: 20px;
+    text-align: center;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .seal-title {
+    font-size: 9.5pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #0d3b66;
+    border-bottom: 1px solid #c5a059;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+  }
+
+  .seal-signature {
+    font-size: 10pt;
+    font-weight: bold;
+    color: #0d3b66;
+    margin-top: 10px;
+  }
+
+  /* LISTAS */
+  ol.ref-list {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 8.5pt;
+    line-height: 1.4;
+  }
+
+  ol.ref-list li {
+    margin-bottom: 4px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ========================================================================= -->
+<!-- CAPA DO TRATADO                                                           -->
+<!-- ========================================================================= -->
+<div class="cover-page">
+  <div class="cover-header">
+    <div class="cover-emblem">ℬ(ℋ)</div>
+    <div class="cover-inst">Projeto Ômega &bull; Pesquisa em Física Teórica e Cosmologia</div>
+    <div class="cover-div">Tratado Metodológico &bull; Fundamentos Quânticos &bull; Relógios Relacionais &bull; Paper 3B</div>
+  </div>
+
+  <div class="cover-body">
+    <div class="cover-title-label">Documento Teórico Consolidado</div>
+    <div class="cover-title">Tratado Geral do<br>Operador Ponte</div>
+    <div class="cover-gold-bar"></div>
+    <div class="cover-subtitle">
+      Da Dinâmica de Histórico na Dupla Fenda à Gravitação Não-Markoviana Cosmológica e Formulação de Relógio Quântico Relacional Aberto
+    </div>
+
+    <div class="cover-zenodo-box">
+      <strong>Custódia Internacional e Registro Permanente Zenodo / CERN:</strong><br>
+      &bull; <em>DOI Oficial deste Tratado:</em> <a href="https://doi.org/10.5281/zenodo.23019172"><strong>10.5281/zenodo.23019172</strong></a><br>
+      &bull; <em>Conceito Global Permanente:</em> DOI: <a href="https://doi.org/10.5281/zenodo.21728897">10.5281/zenodo.21728897</a><br>
+      &bull; <em>Artigo Fundacional Dupla Fenda:</em> DOI: <a href="https://doi.org/10.5281/zenodo.22728568">10.5281/zenodo.22728568</a><br>
+      &bull; <em>Data de Depósito:</em> 28 de Setembro de 2026 &bull; <em>Status:</em> Prioridade Internacional Ativa
+    </div>
+  </div>
+
+  <div class="cover-footer">
+    <div class="cover-author">Luan Borges Fernandes</div>
+    <div class="cover-author-title">Autor e Pesquisador-Chefe &bull; Projeto Ômega</div>
+    <div style="font-size: 8.2pt; color: #444; margin-top: 3px;">Contato do autor: <strong>somos.omega12@gmail.com</strong></div>
+    <div class="cover-date">Setembro de 2026 &bull; Registro Geral Permanente</div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ========================================================================= -->
+<!-- CAPÍTULO 1: INTRODUÇÃO E ESCOPO                                           -->
+<!-- ========================================================================= -->
+<h1 class="part-title">1. Introdução e Escopo do Tratado</h1>
+
+<p>
+A evolução dos sistemas dinâmicos em física teórica esteve historicamente balizada por dois princípios complementares: o formalismo diferencial puramente instantâneo (onde a taxa de variação presente independe do trajeto pregresso) e a geometria de fases holonômicas (onde o transporte de um estado ao longo de um contorno fechado acumula um deslocamento geométrico de fase indelével).
+</p>
+
+<p>
+Nas equações fundamentais de Newton, Lagrange, Hamilton, Schrödinger e Einstein, prevaleceu a hipótese de <em>markovianidade estrita</em>: o estado físico no instante <span class="math">t + dt</span> é computado unicamente a partir das condições de contorno locais em <span class="math">t</span>. Contudo, em sistemas físicos abertos imersos em horizontes causais, o ambiente retém correlações que não decaem instantaneamente.
+</p>
+
+<p>
+O presente tratado documenta a gênese, a evolução formal e a unificação física do <strong>Operador Ponte <span class="math">ℬ(H)</span></strong> desenvolvido por Luan Borges Fernandes. Partindo de sua aplicação primordial no controle de franjas e decoerência em interferência de dupla fenda (registrado no repositório CERN/Zenodo sob o DOI <code>10.5281/zenodo.22728568</code>), o operador é transposto para o regime cosmológico macroscópico (Paper 3B), demonstrando sua capacidade de gerar analiticamente o pré-fator crítico da dinâmica galáctica <span class="math">a<sub>0</sub> = c H<sub>0</sub> / (2π)</span> e de atuar como um <strong>relógio quântico relacional aberto</strong> em espaço-tempos sem parâmetro temporal absoluto.
+</p>
+
+<!-- ========================================================================= -->
+<!-- CAPÍTULO 2: GÊNESE NA DUPLA FENDA                                         -->
+<!-- ========================================================================= -->
+<h1 class="part-title">2. Gênese nos Fundamentos Quânticos: O Operador Ponte na Dupla Fenda</h1>
+
+<h2 class="section-title">2.1. O Problema do Histórico Causal nas Integrais de Caminho</h2>
+<p>
+Na formulação padrão da mecânica quântica por integrais de trajetória de Feynman, a amplitude de transição resulta da soma ponderada sobre caminhos independentes:
+</p>
+
+<div class="math-block">
+  <span class="math">K(x<sub>f</sub>, t<sub>f</sub>; x<sub>i</sub>, t<sub>i</sub>) = ∫ 𝒟[x(t)] exp( (i/ℏ) S[x(t)] )</span>
+  <span class="math-tag">(1)</span>
+</div>
+
+<p>
+Cada trajetória contribui de forma estritamente reversível através da ação clássica <span class="math">S[x(t)]</span>. Todavia, quando uma partícula interage fracamente com graus de liberdade residuais do meio ou com flutuações eletrodinâmicas antes de cruzar o plano das fendas, a linha de universo não se comporta como um feixe desacoplado; a memória das acelerações e perturbações anteriores altera a fase relativa de recombinação.
+</p>
+
+<h2 class="section-title">2.2. Definição Algébrica sobre o Monoide de Históricos</h2>
+<p>
+Para parametrizar a resposta quântica dependente do trajeto, Luan Borges Fernandes definiu o espaço de estados passados como um <strong>monoide de trajetórias causais</strong> <span class="math">ℋ</span>, onde cada elemento <span class="math">H<sub>t</sub></span> encapsula a história contínua:
+</p>
+
+<div class="math-block">
+  <span class="math">H<sub>t</sub> = { x(s), dx/ds, d²x/ds² | s ∈ (-∞, t] }</span>
+  <span class="math-tag">(2)</span>
+</div>
+
+<p>
+munido da operação não-comutativa de concatenação temporal <span class="math">H<sub>t + Δt</sub> = H<sub>t</sub> ★ δH<sub>Δt</sub></span>. O <strong>Operador Ponte</strong> <span class="math">ℬ: ℋ → U(1)</span> atua como o caráter unitário que mapeia o histórico causal no círculo de Lie compacto <span class="math">S¹</span>:
+</p>
+
+<div class="math-block">
+  <span class="math">ℬ(H<sub>t</sub>) = exp( i · ϕ[H<sub>t</sub>] ) ∈ U(1), &nbsp;&nbsp;&nbsp;&nbsp; |ℬ(H<sub>t</sub>)| ≡ 1</span>
+  <span class="math-tag">(3)</span>
+</div>
+
+<h2 class="section-title">2.3. Modulação de Visibilidade de Franjas e Visibilidade Cruzada</h2>
+<p>
+Ao atingir a tela de detecção via fendas <span class="math">γ₁</span> e <span class="math">γ₂</span>, a função de onda total adquire a ponderação unitária do histórico de cada canal:
+</p>
+
+<div class="math-block">
+  <span class="math">Ψ(x, t) = ℬ(H₁) ψ₁(x, t) + ℬ(H₂) ψ₂(x, t)</span>
+  <span class="math-tag">(4)</span>
+</div>
+
+<p>
+A densidade de probabilidade observável no plano focal decompõe-se em:
+</p>
+
+<div class="math-block">
+  <span class="math">P(x) = |ψ₁|² + |ψ₂|² + 2 Re[ ℬ*(H₁) ℬ(H₂) ψ₁* ψ₂ ]</span>
+  <span class="math-tag">(5)</span>
+</div>
+
+<p>
+o que modula o contraste de interferência por um termo de coerência de histórico <span class="math">𝒱 = 𝒱₀ cos(Δϕ<sub>ℬ</sub>)</span>, onde <span class="math">Δϕ<sub>ℬ</sub> = ϕ[H₂] - ϕ[H₁]</span>. Se a dissipação de memória com o ambiente for assimétrica, ocorre uma translação lateral previsível do padrão sem necessidade de quebra de calibre por potenciais eletromagnéticos (diferenciando-se do efeito Aharonov-Bohm).
+</p>
+
+<div class="callout-box">
+  <div class="callout-title">Certificação de Prioridade Intelectual Internacional (Zenodo)</div>
+  O arcabouço inaugural do Operador Ponte na mecânica quântica foi depositado no repositório CERN/Zenodo em <strong>12 de setembro de 2026</strong>:<br>
+  &bull; <strong>Título:</strong> <em>A Causal History-Dependent Bridge Operator for Double-Slit Interference</em><br>
+  &bull; <strong>Autor:</strong> Luan Borges Fernandes<br>
+  &bull; <strong>DOI de Versão:</strong> <a href="https://doi.org/10.5281/zenodo.22728568">10.5281/zenodo.22728568</a> &bull; <strong>DOI de Conceito:</strong> <a href="https://doi.org/10.5281/zenodo.21728897">10.5281/zenodo.21728897</a>
+</div>
+
+<!-- ========================================================================= -->
+<!-- CAPÍTULO 3: TRANSPOSIÇÃO COSMOLÓGICA                                      -->
+<!-- ========================================================================= -->
+<h1 class="part-title">3. Transposição para o Domínio Gravitacional e Cosmológico</h1>
+
+<h2 class="section-title">3.1. O Vácuo Cosmológico como Banho Térmico de Gibbons-Hawking</h2>
+<p>
+No Paper 3B do Projeto Ômega, a mecânica do Operador Ponte foi transposta para escalas astrofísicas. Em uma métrica de Friedmann-Lemaître-Robertson-Walker (FLRW), o espaço-tempo em expansão acelera a matéria contra um horizonte aparente de Cauchy localizado a <span class="math">R<sub>H</sub> = c / H<sub>0</sub></span>.
+</p>
+
+<p>
+De acordo com Gibbons & Hawking (1977), horizontes cosmológicos comportam-se como reservatórios térmicos autênticos em temperatura e entropia finitas:
+</p>
+
+<div class="math-block">
+  <span class="math">T<sub>GH</sub> = ℏ H<sub>0</sub> / (2π k<sub>B</sub>), &nbsp;&nbsp;&nbsp;&nbsp; S<sub>GH</sub> = k<sub>B</sub> c³ A<sub>H</sub> / (4 G ℏ)</span>
+  <span class="math-tag">(6)</span>
+</div>
+
+<p>
+Esse reservatório atua como um banho dissipativo universal: a informação das acelerações galácticas locais é absorvida pelo horizonte cósmico em uma escala de relaxamento de Hubble <span class="math">τ<sub>H</sub> = H<sub>0</sub><sup>-1</sup> ≈ 13,97 	ext{ Gyr}</span>.
+</p>
+
+<h2 class="section-title">3.2. O Funcional Causal de Memória Γ(H<sub>t</sub>)</h2>
+<p>
+Ao longo da linha de universo de um elemento de matéria sujeito à aceleração gravitacional local <span class="math"><strong>a</strong>(s) = -∇Φ(s)</span>, a resposta acumulada é governada pelo funcional quadrático com memória exponencial:
+</p>
+
+<div class="math-block">
+  <span class="math">Γ(H<sub>t</sub>) ≡ ∫<sub>-∞</sub><sup>t</sup> e<sup>-H<sub>0</sub>(t - s)</sup> ||<strong>a</strong>(s)||² ds</span>
+  <span class="math-tag">(7)</span>
+</div>
+
+<p>
+O kernel <span class="math">e<sup>-H<sub>0</sub>(t - s)</sup></span> assegura duas propriedades essenciais:
+</p>
+<p>
+1. <strong>Causalidade Retardada:</strong> O funcional depende unicamente do passado <span class="math">s ≤ t</span>, sem antecipação de acelerações futuras;<br>
+2. <strong>Finitude Assintótica:</strong> A dissipação exponencial na escala de Hubble previne divergências temporais seculares para trajetórias estacionárias.
+</p>
+
+<h2 class="section-title">3.3. Análise Dimensional Estrita e a Escala Universal ħ<sub>Ω</sub> ≡ c² H<sub>0</sub></h2>
+<p>
+A dimensão física de <span class="math">Γ(H<sub>t</sub>)</span> no Sistema Internacional é:
+</p>
+
+<div class="math-block">
+  <span class="math">[Γ] = [ ∫ a² dt ] = ( [L]² / [T]⁴ ) · [T] = [L]² [T]⁻³ = m² · s⁻³</span>
+  <span class="math-tag">(8)</span>
+</div>
+
+<p>
+Essa grandeza física expressa a <strong>potência cinemática específica</strong> (variação de energia por unidade de massa). No espaço-tempo cósmico, a única combinação independente de massas que possui dimensão idêntica <span class="math">[L]² [T]⁻³</span> é a capacidade cinemática do horizonte cosmológico:
+</p>
+
+<div class="callout-box gold">
+  <div class="callout-title">Constante Cinemática Universal do Horizonte de Cauchy</div>
+  <div class="math-block">
+    <span class="math"><strong>ħ<sub>Ω</sub> ≡ c² H<sub>0</sub></strong> &nbsp;&nbsp;&nbsp;&nbsp; ([ħ<sub>Ω</sub>] = [c²][H<sub>0</sub>] = [L]² [T]⁻³)</span>
+    <span class="math-tag">(9)</span>
+  </div>
+  Enquanto a constante de Planck <span class="math">ℏ</span> normaliza a ação mecânica por unidade de fase quântica (<span class="math">m² · kg · s⁻¹</span>), a escala <span class="math">ħ<sub>Ω</sub></span> normaliza a potência cinemática por unidade de fase geométrica orbital em relação ao horizonte.
+</div>
+
+<h2 class="section-title">3.4. O Operador Ponte Cosmológico</h2>
+<p>
+Definida a normalização, o Operador Ponte cosmológico atua como a projeção compacta:
+</p>
+
+<div class="math-block">
+  <span class="math">ℬ(H<sub>t</sub>) = exp( i · Γ(H<sub>t</sub>) / ħ<sub>Ω</sub> ) = exp( i · ∫<sub>-∞</sub><sup>t</sup> e<sup>-H<sub>0</sub>(t - s)</sup> ||<strong>a</strong>(s)||² ds / (c² H<sub>0</sub>) )</span>
+  <span class="math-tag">(10)</span>
+</div>
+
+<p>
+Para uma trajetória circular uniforme de aceleração constante <span class="math">a</span>, a integração fornece <span class="math">Γ(a) = a² / H<sub>0</sub></span>, resultando na fase estacionária acumulada:
+</p>
+
+<div class="math-block">
+  <span class="math">Φ(a) = Γ(a) / ħ<sub>Ω</sub> = ( a² / H<sub>0</sub> ) / ( c² H<sub>0</sub> ) = ( a / (c H<sub>0</sub>) )²</span>
+  <span class="math-tag">(11)</span>
+</div>
+
+<!-- ========================================================================= -->
+<!-- CAPÍTULO 4: HOLONOMIA E DEDUÇÃO DE a0                                     -->
+<!-- ========================================================================= -->
+<h1 class="part-title">4. Geometria Diferencial, Holonomia e Emergência da Escala Crítica a₀</h1>
+
+<h2 class="section-title">4.1. Teorema da Bipartição Orbital e Atraso Secular -π²/c²</h2>
+<p>
+Em um sistema dinâmico conservativo clássico, o avanço de fase em uma revolução completa é rigorosamente o dobro da meia-volta. No entanto, sob retenção causal com kernel <span class="math">e<sup>-H<sub>0</sub> τ</sup></span>, particionamos a órbita de período <span class="math">T = 2π / Ω</span> em:
+</p>
+<p>
+&bull; Primeiro semi-período: <span class="math">H₁ ⇒ s ∈ [0, T/2]</span><br>
+&bull; Revolução completa: <span class="math">H<sub>total</sub> ⇒ s ∈ [0, T]</span>
+</p>
+
+<p>
+A integração analítica revela o resíduo holonômico:
+</p>
+
+<div class="math-block">
+  <span class="math">ΔΓ<sub>hol</sub> = Γ(H<sub>total</sub>) - 2 Γ(H₁) = (a² / H<sub>0</sub>) [ (1 - e<sup>-H<sub>0</sub> T</sup>) - 2(1 - e<sup>-H<sub>0</sub> T / 2</sup>) ]</span>
+  <span class="math-tag">(12)</span>
+</div>
+
+<p>
+Definindo o parâmetro adimensional <span class="math">ε ≡ H<sub>0</sub> T / 2 ≈ 0,008 ≪ 1</span> e expandindo em série de Taylor (<span class="math">1 - e<sup>-ε</sup> ≈ ε - ε²/2 + …</span>):
+</p>
+
+<div class="math-block">
+  <span class="math">ΔΓ<sub>hol</sub> ≈ - (a² T² H<sub>0</sub>) / 4</span>
+  <span class="math-tag">(13)</span>
+</div>
+
+<p>
+Em órbita circular rígida <span class="math">a T = 2π v = 2π (rΩ)</span>, de modo que na base angular unitária <span class="math">Ω² T² = 4π²</span>, obtendo-se <span class="math">ΔΓ<sub>hol</sub> ≈ -π² H<sub>0</sub></span>. Dividindo pela escala universal <span class="math">ħ<sub>Ω</sub> = c² H<sub>0</sub></span>:
+</p>
+
+<div class="callout-box">
+  <div class="callout-title">Defasagem Holonômica Secular Exata</div>
+  <div class="math-block">
+    <span class="math"><strong>Δϕ<sub>hol</sub> = ΔΓ<sub>hol</sub> / ħ<sub>Ω</sub> = -π² H<sub>0</sub> / (c² H<sub>0</sub>) = -(π / c)²</strong></span>
+    <span class="math-tag">(14)</span>
+  </div>
+  O sinal negativo demonstra que a retenção causal impõe um <strong>atraso de fase secular</strong> acumulado na trajetória orbital em relação à dinâmica newtoniana pura.
+</div>
+
+<h2 class="section-title">4.2. A 1-Forma de Conexão de Levi-Civita e o Loop de Wilson</h2>
+<p>
+Na Relatividade Geral, a componente de conexão associada à aceleração gravitacional de uma congruência temporal em uma folheação <span class="math">3+1</span> é dada por <span class="math">Γ₀₀<sup>i</sup> = a<sup>i</sup> / c²</span>. Definimos a 1-forma espacial de conexão:
+</p>
+
+<div class="math-block">
+  <span class="math"><strong>A</strong><sub>Ω</sub> ≡ <strong>a</strong> / c² &nbsp;&nbsp;&nbsp;&nbsp; ([<strong>A</strong><sub>Ω</sub>] = [L]⁻¹)</span>
+  <span class="math-tag">(15)</span>
+</div>
+
+<p>
+Pela conservação do momento angular, as trajetórias formam planos bidimensionais estáveis. A interseção desse plano com o horizonte de Cauchy aparente (<span class="math">R<sub>H</sub> = c / H<sub>0</sub></span>) é um grande círculo equatorial <span class="math">S¹</span> de perímetro:
+</p>
+
+<div class="math-block">
+  <span class="math">L<sub>H</sub> = 2π R<sub>H</sub> = 2π ( c / H<sub>0</sub> )</span>
+  <span class="math-tag">(16)</span>
+</div>
+
+<p>
+Calculando a circulação de Wilson da 1-forma <span class="math"><strong>A</strong><sub>Ω</sub></span> ao longo desse grande círculo de horizonte:
+</p>
+
+<div class="math-block">
+  <span class="math">Δθ = ∮<sub>S¹</sub> <strong>A</strong><sub>Ω</sub> · d<strong>l</strong> = ( a / c² ) · L<sub>H</sub> = ( a / c² ) · ( 2π c / H<sub>0</sub> ) = a / [ c H<sub>0</sub> / (2π) ]</span>
+  <span class="math-tag">(17)</span>
+</div>
+
+<h2 class="section-title">4.3. Dedução Geométrica da Aceleração Crítica e Alinhamento com o Paper 3B</h2>
+<p>
+A aceleração crítica emerge no denominador como o valor que normaliza a fase holonômica de Wilson para <span class="math">Δθ = 1</span> radiano:
+</p>
+
+<div class="callout-box gold">
+  <div class="callout-title">Emergência Geométrica Estrita da Escala a<sub>*</sub></div>
+  <div class="math-block">
+    <span class="math"><strong>a<sub>*</sub> ≡ (c H<sub>0</sub>) / (2π) ≈ 1,08 – 1,13 × 10⁻¹⁰ m/s²</strong></span>
+    <span class="math-tag">(18)</span>
+  </div>
+  O pré-fator <span class="math">1/(2π)</span> não é introduzido fenomenologicamente; decorre unicamente da compacidade geométrica da 1-esfera <span class="math">S¹</span> no horizonte de Cauchy.
+</div>
+
+<p>
+<strong>Ressalva Epistemológica e Relação com o Valor Observacional <span class="math">a₀<sup>obs</sup></span> (Paper 3B):</strong><br>
+É imperativo estabelecer a distinção metodológica rigorosa entre a escala teórica pura <span class="math">a<sub>*</sub></span> e o ajuste fenomenológico empírico <span class="math">a₀<sup>obs</sup> ≈ 1,20 × 10⁻¹⁰ m/s²</span>:
+</p>
+<p>
+1. <em>Dependência de <span class="math">H₀</span>:</em> Sob a taxa global do Planck (<span class="math">H<sub>global</sub> = 67,36 km/s/Mpc</span>), obtém-se <span class="math">a<sub>*,global</sub> = 1,042 × 10⁻¹⁰ m/s²</span>. No interior do supervoid KBC onde residem as galáxias SPARC, a sobreelevação local calculada via média de Buchert no Paper 3B (<span class="math">H<sub>loc</sub> ≈ 70,0 km/s/Mpc</span>) fornece <span class="math">a<sub>*,loc</sub> ≈ 1,083 × 10⁻¹⁰ m/s²</span> (com medições locais SH0ES atingindo <span class="math">1,130 × 10⁻¹⁰ m/s²</span>);<br>
+2. <em>Discrepância Residual de 5% a 10% (4,65% no KBC void):</em> Essa discreta diferença é subdominante às incertezas astrofísicas sistemáticas de razão massa-luminosidade estelar (<span class="math">ϒ<sub>*</sub> ∈ [0,30, 0,80] ⇒ a₀ ∈ [0,90, 1,40] × 10⁻¹⁰ m/s²</span>) e à escolha de função de interpolação (<span class="math">μ₁ ⇒ 1,20 × 10⁻¹⁰</span> vs <span class="math">μ₂ ⇒ 0,90 × 10⁻¹⁰ m/s²</span>);<br>
+3. <em>Definição de Crossover:</em> Fixar <span class="math">Δθ = 1</span> rad é uma convenção de escala característica dimensional (análoga ao critério de Rayleigh em óptica), solucionando a coincidência cosmológica de 60 ordens de grandeza (<span class="math">a₀ ∼ c H₀</span>) e derivando o pré-fator topológico exato <span class="math">1/(2π)</span>.
+</p>
+
+<p>
+A física do crossover cinemático é imediatamente elucidada:
+</p>
+<p>
+&bull; <strong>Regime de Alta Aceleração (<span class="math">a ≫ a<sub>*</sub> ⇒ Δθ ≫ 1</span>):</strong> Flutuações ultra-rápidas de fase causam interferência destrutiva completa (<span class="math">⟨ℬ⟩ → 0</span>), desacoplando a memória de vácuo e restaurando a gravitação clássica newtoniana;<br>
+&bull; <strong>Regime de Baixa Aceleração (<span class="math">a ≪ a<sub>*</sub> ⇒ Δθ ≪ 1</span>):</strong> A fase permanece coerente ao longo de múltiplas revoluções de horizonte, ativando a resposta coletiva não-linear de MOND (<span class="math">a = √(a<sub>N</sub> a<sub>*</sub>)</span>).
+</p>
+
+<div class="page-break"></div>
+
+<!-- ========================================================================= -->
+<!-- CAPÍTULO 5: ANÁLISE COMPARATIVA DE RELÓGIOS                               -->
+<!-- ========================================================================= -->
+<h1 class="part-title">5. Análise Comparativa: Do Relógio Clássico ao Relógio Quântico Relacional</h1>
+
+<h2 class="section-title">5.1. O Relógio Clássico e suas Premissas Subjacentes</h2>
+<p>
+Na mecânica newtoniana, o tempo <span class="math">t ∈ ℝ</span> é postulado como um fluxo absoluto exterior, independente da matéria. Na Relatividade Geral, embora substituído pelo tempo próprio ao longo de cada geodésica (<span class="math">c dτ = √(-g<sub>μν</sub> dx<sup>μ</sup> dx<sup>ν</sup>)</span>), o relógio permanece uma abstração passiva: idealiza-se um ponteiro que avança sem sofrer retroação mecânica, sem consumir energia e sem violar a reversibilidade temporal estrita (<span class="math">t → -t</span>) das equações de campo.
+</p>
+
+<h2 class="section-title">5.2. O Mecanismo de Page & Wootters (1983) em Sistemas Fechados</h2>
+<p>
+Na gravitação quântica canônica, a equação de Wheeler-DeWitt estabelece que o estado quântico total do universo é estacionário:
+</p>
+
+<div class="math-block">
+  <span class="math">Ĥ<sub>total</sub> |Ψ⟩ = 0</span>
+  <span class="math-tag">(19)</span>
+</div>
+
+<p>
+Não existe uma derivada temporal absoluta <span class="math">iℏ ∂<sub>t</sub> |Ψ⟩</span>. Para restabelecer a dinâmica observada, Page & Wootters (1983) particionaram o espaço de Hilbert em <span class="math">ℋ<sub>total</sub> = ℋ<sub>C</sub> ⊗ ℋ<sub>S</sub></span>, onde <span class="math">ℋ<sub>C</sub></span> é o subsistema de relógio quântico e <span class="math">ℋ<sub>S</sub></span> é o sistema em evolução. O tempo emerge <em>relacionalmente</em> pela projeção condicional:
+</p>
+
+<div class="math-block">
+  <span class="math">|ψ(t)⟩<sub>S</sub> = ⟨t|<sub>C</sub> ⊗ 𝕀<sub>S</sub> |Ψ⟩</span>
+  <span class="math-tag">(20)</span>
+</div>
+
+<p>
+Embora seminal, a formulação original de Page & Wootters assume um relógio hamiltoniano isolado, fechado e reversível. Em dimensões finitas, sistemas quânticos fechados sofrem inevitavelmente a recorrência quântica de Poincaré, invertendo o sentido aparente do ponteiro e perdendo a capacidade de discriminar o fluxo macroscópico causal.
+</p>
+
+<h2 class="section-title">5.3. Relógios Quânticos Autônomos e Irreversibilidade (Erker et al., 2017)</h2>
+<p>
+Em trabalho fundamental na <em>Physical Review X</em>, Erker et al. (2017) demonstraram que a operação autônoma de um relógio quântico realista exige estritamente um <strong>sistema aberto acoplado a gradientes térmicos fora do equilíbrio</strong>. Para que o ponteiro avance monotonicamente sem recuar por flutuações quânticas, o dispositivo necessita dissipar entropia continuamente para um reservatório:
+</p>
+
+<div class="math-block">
+  <span class="math">ΔS<sub>banho</sub> = Q / T<sub>banho</sub> &gt; 0</span>
+  <span class="math-tag">(21)</span>
+</div>
+
+<p>
+A quebra da simetria temporal e a produção contínua de entropia constituem o requisito físico indispensável para a estabilidade da medição temporal.
+</p>
+
+<h2 class="section-title">5.4. O Operador Ponte como Relógio Quântico Relacional Aberto</h2>
+<p>
+O <strong>Operador Ponte <span class="math">ℬ(H<sub>t</sub>) ∈ U(1)</span></strong> unifica de maneira natural os princípios relacionais de Page & Wootters à necessidade de dissipação termodinâmica autônoma de Erker et al.:
+</p>
+
+<p>
+1. <strong>O Ponteiro Compacto no Toro <span class="math">S¹</span>:</strong>  
+O ângulo de fase <span class="math">θ(t) = Γ(H<sub>t</sub>) / ħ<sub>Ω</sub> (mod 2π)</span> atua exatamente como um ponteiro angular contínuo que percorre o mostrador circular unitário <span class="math">U(1)</span>;<br>
+2. <strong>Medição Relacional de Potência Cinemática:</strong>  
+O operador não registra segundos de Minkowski arbitrários; ele mede a razão relacional entre a potência cinemática acumulada pelo subsistema bariônico acelerado e a capacidade física máxima de suporte do horizonte cósmico (<span class="math">ħ<sub>Ω</sub> = c² H<sub>0</sub></span>);<br>
+3. <strong>Dissipação no Banho de Gibbons-Hawking:</strong>  
+O kernel de memória exponencial <span class="math">e<sup>-H<sub>0</sub>(t - s)</sup></span> quebra ativamente a simetria de reversão temporal (<span class="math">t → -t</span>). O subsistema dissipa informação cinemática diretamente para o banho térmico cosmológico, fornecendo a flecha de tempo indispensável para evitar recorrências e garantir a estabilidade do ponteiro;<br>
+4. <strong>Não-Markovianidade Estrutural:</strong>  
+Diferentemente de relógios térmicos atômicos usuais (que esquecem o banho quase instantaneamente), o horizonte de Cauchy retém correlações durante o tempo de Hubble (<span class="math">τ<sub>H</sub> ≈ 13,97 	ext{ Gyr}</span>), permitindo que o estado quântico de fase carregue o histórico orbital galáctico secular.
+</p>
+
+<h2 class="section-title">5.5. Tabela Comparativa Estrutural entre Modelos de Relógio</h2>
+
+<table class="comp-table">
+  <thead>
+    <tr>
+      <th>Dimensão / Propriedade</th>
+      <th>Relógio Clássico (Newton / RG)</th>
+      <th>Relógio de Page & Wootters (1983)</th>
+      <th>Relógio Térmico Autônomo (Erker 2017)</th>
+      <th>Operador Ponte ℬ(H) (Projeto Ômega)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Variável de Ponteiro</strong></td>
+      <td>Coordenada <span class="math">t</span> ou tempo próprio <span class="math">dτ</span></td>
+      <td>Autoestado de relógio <span class="math">|t⟩<sub>C</sub> ∈ ℋ<sub>C</sub></span></td>
+      <td>População de transição quântica</td>
+      <td>Ângulo de fase unitário <span class="math">θ(t) ∈ U(1) ≅ S¹</span></td>
+    </tr>
+    <tr>
+      <td><strong>Topologia do Mostrador</strong></td>
+      <td>Linha contínua euclidiana <span class="math">ℝ</span></td>
+      <td>Espaço de Hilbert linear <span class="math">ℋ<sub>C</sub></span></td>
+      <td>Espaço de densidade matricial <span class="math">ρ<sub>C</sub></span></td>
+      <td>Círculo compacto de Lie <span class="math">S¹</span> (<span class="math">|ℬ| ≡ 1</span>)</td>
+    </tr>
+    <tr>
+      <td><strong>Origem da Dinâmica</strong></td>
+      <td>Postulado axiomático externo</td>
+      <td>Emaranhamento estático <span class="math">Ĥ<sub>tot</sub>|Ψ⟩ = 0</span></td>
+      <td>Correntes de calor entre banhos</td>
+      <td>Integral de aceleração causal <span class="math">Γ(H<sub>t</sub>)</span></td>
+    </tr>
+    <tr>
+      <td><strong>Reversibilidade Temporal</strong></td>
+      <td>Simétrica sob inversão (<span class="math">t → -t</span>)</td>
+      <td>Unitária fechada (reversível)</td>
+      <td>Irreversível (<span class="math">ΔS<sub>total</sub> &gt; 0</span>)</td>
+      <td>Irreversível (kernel <span class="math">e<sup>-H<sub>0</sub>(t - s)</sup></span>)</td>
+    </tr>
+    <tr>
+      <td><strong>Acoplamento com o Meio</strong></td>
+      <td>Inexistente (sistema isolado)</td>
+      <td>Inexistente (sistema conservativo)</td>
+      <td>Banhos térmicos microscópicos</td>
+      <td>Horizonte de Cauchy (banho de Hubble)</td>
+    </tr>
+    <tr>
+      <td><strong>Escala Física Universal</strong></td>
+      <td>Convenção humana arbitrária</td>
+      <td>Espalhamento espectral de <span class="math">Ĥ<sub>C</sub></span></td>
+      <td>Constante de Boltzmann <span class="math">k<sub>B</sub></span> e <span class="math">ΔT</span></td>
+      <td>Capacidade do horizonte <span class="math">ħ<sub>Ω</sub> ≡ c² H<sub>0</sub></span></td>
+    </tr>
+    <tr class="highlight-row">
+      <td><strong>Fenômeno Físico Explicado</strong></td>
+      <td>Cinemática celeste em geodésicas</td>
+      <td>Emergência da Eq. de Schrödinger</td>
+      <td>Limites de precisão em nanodispositivos</td>
+      <td>Crossover de aceleração <span class="math">a<sub>*</sub> = c H<sub>0</sub> / (2π)</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ========================================================================= -->
+<!-- CAPÍTULO 6: CONSISTÊNCIA E VALIDAÇÃO NUMÉRICA                            -->
+<!-- ========================================================================= -->
+<h1 class="part-title">6. Consistência Dinâmica, Conservação e Implementação Numérica</h1>
+
+<h2 class="section-title">6.1. O Tensor de Memória Θ<sub>μν</sub> e a Conservação Covariante ∇<sup>μ</sup> Θ<sub>μν</sub> ≡ 0</h2>
+<p>
+Para manter a compatibilidade estrita com a Relatividade Geral e as identidades contraídas de Bianchi (<span class="math">∇<sup>μ</sup> G<sub>μν</sub> ≡ 0</span>), o acoplamento do Operador Ponte gera um tensor de tensões efetivo de vácuo <span class="math">Θ<sub>μν</sub></span> nas equações de campo modificadas:
+</p>
+
+<div class="math-block">
+  <span class="math">G<sub>μν</sub> + Λ g<sub>μν</sub> = ( 8π G / c⁴ ) [ T<sub>μν</sub><sup>mat</sup> + Θ<sub>μν</sub> ]</span>
+  <span class="math-tag">(22)</span>
+</div>
+
+<p>
+A conservação covariante local é estritamente satisfeita no bulk quadridimensional:
+</p>
+
+<div class="callout-box">
+  <div class="callout-title">Teorema de Conservação Covariante do Vácuo</div>
+  <div class="math-block">
+    <span class="math"><strong>∇<sup>μ</sup> Θ<sub>μν</sub> ≡ 0</strong></span>
+    <span class="math-tag">(23)</span>
+  </div>
+  impedindo qualquer criação espúria de momento linear ou energia na variedade espaço-temporal.
+</div>
+
+<h2 class="section-title">6.2. O Acoplamento Gravitacional Universal α<sub>Ω</sub> = c / (4G)</h2>
+<p>
+Calibrando a intensidade do tensor de memória pela aceleração crítica geométrica <span class="math">a<sub>*</sub> = c H<sub>0</sub> / (2π)</span>:
+</p>
+
+<div class="math-block">
+  <span class="math">α<sub>Ω</sub> = ( c² H<sub>0</sub> ) / [ 8π G a<sub>*</sub> ] = ( c² H<sub>0</sub> ) / [ 8π G ( c H<sub>0</sub> / 2π ) ] = <strong>c / (4 G)</strong></span>
+  <span class="math-tag">(24)</span>
+</div>
+
+<p>
+A constante de Hubble <span class="math">H<sub>0</sub></span> cancela-se identicamente na razão! O acoplamento da memória com a curvatura local do espaço-tempo fixa-se exclusivamente através das constantes fundamentais <span class="math">c</span> e <span class="math">G</span>.
+</p>
+
+<h2 class="section-title">6.3. Algoritmo Causal 𝒪(N) e Verificação Numérica</h2>
+<p>
+Na biblioteca computacional de referência do projeto (<code>src/bridge_operator.py</code>), a integração contínua é calculada através de uma relação de recorrência temporal de complexidade linear <span class="math">𝒪(N)</span>:
+</p>
+
+<div class="math-block">
+  <span class="math">Γ(t<sub>k+1</sub>) = e<sup>-H<sub>0</sub> Δt<sub>k</sub></sup> Γ(t<sub>k</sub>) + (Δt<sub>k</sub> / 2) [ e<sup>-H<sub>0</sub> Δt<sub>k</sub></sup> ||<strong>a</strong>(t<sub>k</sub>)||² + ||<strong>a</strong>(t<sub>k+1</sub>)||² ]</span>
+  <span class="math-tag">(25)</span>
+</div>
+
+<p>
+O Operador Ponte é atualizado por rotação unitária:
+</p>
+
+<div class="math-block">
+  <span class="math">ℬ(t<sub>k+1</sub>) = exp( i · Γ(t<sub>k+1</sub>) / ħ<sub>Ω</sub> )</span>
+  <span class="math-tag">(26)</span>
+</div>
+
+<p>
+Essa implementação foi validada por 23 testes unitários automatizados (<code>tests/test_bridge_operator.py</code>), demonstrando convergência quadrática com o passo temporal e conservação de unitariedade (<span class="math">||ℬ| - 1| &lt; 10⁻¹⁶</span>).
+</p>
+
+<!-- ========================================================================= -->
+<!-- CAPÍTULO 7: CONCLUSÃO E CERTIFICAÇÃO                                     -->
+<!-- ========================================================================= -->
+<h1 class="part-title">7. Conclusão e Certificação de Autoria</h1>
+
+<p>
+O percurso formal sistematizado neste tratado estabelece que o <strong>Operador Ponte <span class="math">ℬ(H)</span></strong> constitui uma estrutura matemática unificada capaz de interligar domínios físicos tradicionalmente desconexos:
+</p>
+
+<p>
+1. <strong>Fundamentos da Mecânica Quântica:</strong> Permite modular padrões de interferência e taxas de decoerência a partir da retenção causal de históricos no monoide <span class="math">ℋ</span>, garantido pela prioridade intelectual internacional de 12 de setembro de 2026 no Zenodo (DOI <code>10.5281/zenodo.22728568</code>);<br>
+2. <strong>Dinâmica Gravitacional Cosmológica:</strong> Deriva a escala geométrica de aceleração crítica <span class="math">a<sub>*</sub> = c H<sub>0</sub> / (2π) ≈ 1,08 – 1,13 × 10⁻¹⁰ m/s²</span> via circulação de Wilson no grande círculo equatorial <span class="math">S¹</span> do horizonte de Cauchy, eliminando o caráter ad-hoc das teorias puramente fenomenológicas com a devida demarcação de calibração do Paper 3B;<br>
+3. <strong>Epistemologia do Tempo Relacional:</strong> Concretiza a fusão entre a gravitação sem tempo de Page & Wootters e a termodinâmica autônoma irreversível de Erker et al., operando como um relógio quântico relacional aberto calibrado pela capacidade cinemática universal <span class="math">ħ<sub>Ω</sub> = c² H<sub>0</sub></span>.
+</p>
+
+<div class="sovereign-seal">
+  <div class="seal-title">Termo de Certificação e Custódia Científica</div>
+  <div style="font-size: 8.7pt; color: #333; line-height: 1.45;">
+    Este tratado consolida a formulação do Operador Ponte, sua constante dimensional <span class="math">ħ<sub>Ω</sub></span>, seu resíduo holonômico secular <span class="math">Δϕ<sub>hol</sub> = -(π/c)²</span> e sua caracterização como relógio quântico relacional aberto.<br><br>
+    O documento integra o acervo perene do <strong>Projeto Ômega</strong> e subsidia o <strong>Paper 3B</strong> de submissão internacional.
+  </div>
+
+  <div class="seal-signature">
+    LUAN BORGES FERNANDES<br>
+    <span style="font-size: 8.2pt; font-weight: normal; color: #555; text-transform: uppercase; letter-spacing: 1px;">
+      Autor e Pesquisador-Chefe &bull; Projeto Ômega
+    </span>
+  </div>
+
+  <div style="font-size: 8.2pt; color: #444; margin-top: 6px;">
+    Contato do autor: <strong>somos.omega12@gmail.com</strong>
+  </div>
+
+  <div style="font-size: 7.8pt; color: #777; margin-top: 10px; letter-spacing: 0.8px;">
+    REGISTRO OFICIAL PERMANENTE &bull; REPOSITÓRIO CERN/ZENODO &bull; DOI: 10.5281/zenodo.23019172 &bull; SETEMBRO DE 2026
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ========================================================================= -->
+<!-- REFERÊNCIAS BIBLIOGRÁFICAS                                                -->
+<!-- ========================================================================= -->
+<h1 class="part-title">8. Referências Bibliográficas</h1>
+
+<ol class="ref-list">
+  <li><strong>M. Milgrom</strong>, <em>A modification of the Newtonian dynamics as a possible alternative to the hidden mass hypothesis</em>, Astrophys. J. <strong>270</strong>, 365 (1983).</li>
+  <li><strong>M. Milgrom</strong>, <em>The MOND limit from spacetime scale invariance</em>, Astrophys. J. <strong>698</strong>, 1630 (2009).</li>
+  <li><strong>R. P. Feynman and A. R. Hibbs</strong>, <em>Quantum Mechanics and Path Integrals</em>, McGraw-Hill, New York (1965).</li>
+  <li><strong>M. V. Berry</strong>, <em>Quantal phase factors accompanying adiabatic changes</em>, Proc. R. Soc. Lond. A <strong>392</strong>, 45 (1984).</li>
+  <li><strong>Y. Aharonov and D. Bohm</strong>, <em>Significance of electromagnetic potentials in quantum theory</em>, Phys. Rev. <strong>115</strong>, 485 (1959).</li>
+  <li><strong>G. W. Gibbons and S. W. Hawking</strong>, <em>Cosmological event horizons, thermodynamics, and particle creation</em>, Phys. Rev. D <strong>15</strong>, 2738 (1977).</li>
+  <li><strong>D. N. Page and W. K. Wootters</strong>, <em>Evolution without evolution: Dynamics described by stationary observables</em>, Phys. Rev. D <strong>27</strong>, 2885 (1983).</li>
+  <li><strong>W. K. Wootters</strong>, <em>“Time” replaced by quantum correlations</em>, Int. J. Theor. Phys. <strong>23</strong>, 701 (1984).</li>
+  <li><strong>P. Erker, M. T. Mitchison, R. Silva, M. P. Woods, N. Brunner, and M. Huber</strong>, <em>Autonomous Quantum Clocks: Does Thermodynamic Irreversibility Guarantee Clock Performance?</em>, Phys. Rev. X <strong>7</strong>, 031022 (2017).</li>
+  <li><strong>E. Verlinde</strong>, <em>On the Origin of Gravity and the Laws of Newton</em>, JHEP <strong>2011</strong>, 29 (2011).</li>
+  <li><strong>E. Verlinde</strong>, <em>Emergent Gravity and the Dark Universe</em>, SciPost Phys. <strong>2</strong>, 016 (2017).</li>
+  <li><strong>F. Lelli, S. S. McGaugh, and J. M. Schombert</strong>, <em>SPARC: Mass Models for 175 Disk Galaxies with Spitzer Photometry and Accurate Rotation Curves</em>, Astron. J. <strong>152</strong>, 157 (2016).</li>
+  <li><strong>S. S. McGaugh, F. Lelli, and J. M. Schombert</strong>, <em>Radial Acceleration Relation in Rotationally Supported Galaxies</em>, Phys. Rev. Lett. <strong>117</strong>, 201101 (2016).</li>
+  <li><strong>R. Jordan, D. Kinderlehrer, and F. Otto</strong>, <em>The Variational Formulation of the Fokker--Planck Equation</em>, SIAM J. Math. Anal. <strong>29</strong>, 1 (1998).</li>
+  <li><strong>L. B. Fernandes</strong>, <em>A Causal History-Dependent Bridge Operator for Double-Slit Interference</em>, Zenodo, DOI: <a href="https://doi.org/10.5281/zenodo.22728568">10.5281/zenodo.22728568</a> (2026).</li>
+  <li><strong>L. B. Fernandes</strong>, <em>SBAF: A Generalized Symmetric Bayesian Audit Framework for Extragalactic Kinematics</em>, Projeto Ômega, Paper 1B (2026).</li>
+  <li><strong>L. B. Fernandes</strong>, <em>Non-Markovian Vacuum Dynamics and the Emergence of the Cosmological Acceleration Threshold</em>, Projeto Ômega, Paper 3B (2026).</li>
+  <li><strong>L. B. Fernandes</strong>, <em>The Causal Bridge Operator as an Open Relational Quantum Clock: From Double-Slit Memory to Non-Markovian Cosmic Horizon Dynamics and Critical Acceleration</em>, Zenodo, DOI: <a href="https://doi.org/10.5281/zenodo.23019172">10.5281/zenodo.23019172</a> (2026).</li>
+</ol>
+
+</body>
+</html>

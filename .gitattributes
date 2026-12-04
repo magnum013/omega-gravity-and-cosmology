@@ -1,0 +1,4 @@
+# Preserve exact byte sequences for SHA-256 manifests across OSes
+03_dirac_3plus1_topological/** -text
+04_quantum_clock_wilson_loop/** -text
+05_harmonic_tidal_damper_v35/** -text

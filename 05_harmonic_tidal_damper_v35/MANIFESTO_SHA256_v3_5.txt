@@ -1,0 +1,11 @@
+﻿PROJETO OMEGA — SHA-256 INTEGRITY MANIFEST (V3.5)
+Zenodo Concept DOI: 10.5281/zenodo.22758654
+==============================================================================
+3c553a476097e015c899abb152c949ff703c85079e2f7ee4863395a5decc9949  01_w1_hcn_benford_exact.py
+60a2064fac80f0bf192e5c563bb3db6baf3f598d01418b88866a4d03dc3d7c1a  02_teorema_d3_fisher_ks_controls.py
+a5040cad0300803ee1968a6c829bf2e972745938bd92b02157a89c0363718db4  CHANGELOG_v3_5.md
+ba53bc5a0dab0a0c80bebb3faa68a8012b8e93b1c99e6bd5456f7bb43be533f1  MANUSCRITO_THE_HARMONIC_TIDAL_DAMPER_v3.md
+07ace1c4d16ec34c540565132a756c8c648d28a8f7cadbf572ef1004bfe4d0ad  MANUSCRITO_THE_HARMONIC_TIDAL_DAMPER_v3.pdf
+7140aa8f869a90a129dfd50a74260347726a66a86b9dade08a7f7d46d1f84292  PACOTE_REPRODUCIBILIDADE_ARM_v3_5.zip
+a2393cc3ca5975ab74fee6ae5d98a0c9c0747a4da124fda9c2026831eef867c9  README.md
+==============================================================================

@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+title: "Omega Gravity & Cosmology: SPARC Bayesian Selection, Horizon Acceleration a0 = cH0, 3+1 Dirac Constraints, Quantum Clock Holonomy, and Harmonic Tidal Damper (v3.5)"
+message: "If you use these manuscripts, datasets, or verification pipelines, please cite the relevant CERN/Zenodo DOI(s) below."
+type: software
+version: "3.5.0"
+date-released: "2026-11-10"
+doi: "10.5281/zenodo.23993958"
+repository-code: "https://github.com/magnum013/omega-gravity-and-cosmology"
+authors:
+  - family-names: Fernandes
+    given-names: Luan Borges
+    email: somos.omega12@gmail.com
+    affiliation: "Ocean Systems Research Division / Projeto Ômega, Guarulhos, SP, Brazil"
+license: CC-BY-4.0
+keywords:
+  - SPARC Galaxies
+  - Radial Acceleration Relation
+  - Bayesian Model Selection
+  - Horizon Boundary Conditions
+  - Cosmological Wilson Loop
+  - Relational Quantum Clock
+  - 3+1 ADM Hamiltonian Dirac Constraints
+  - Disformal Boundary Field Theory
+  - Project Omega
+preferred-citation:
+  type: report
+  title: "The Harmonic Tidal Damper (Geometric Inertial Mask): Divisor Measure Convergence to Benford, Exact W1 Transport Bounds, and an Effective Disformal Boundary Field Theory (v3.5)"
+  authors:
+    - family-names: Fernandes
+      given-names: Luan Borges
+      affiliation: "Ocean Systems Research Division / Projeto Ômega, Guarulhos, SP, Brazil"
+  year: 2026
+  doi: "10.5281/zenodo.23993958"
+references:
+  - type: software
+    title: "Replication Package & Bayesian Selection for SPARC Galaxies: Radial Acceleration Relation vs. NFW Halos"
+    authors:
+      - family-names: Fernandes
+        given-names: Luan Borges
+    year: 2026
+    doi: "10.5281/zenodo.22727763"
+  - type: article
+    title: "First-Principles Variational Derivation of the Critical Acceleration Scale a0 = cH0 from Horizon Boundary"
+    authors:
+      - family-names: Fernandes
+        given-names: Luan Borges
+    year: 2026
+    doi: "10.5281/zenodo.22698535"
+  - type: article
+    title: "The Unified Topological Framework of Project Omega: 3+1 Hamiltonian Dirac Constraints and Chiral Generations"
+    authors:
+      - family-names: Fernandes
+        given-names: Luan Borges
+    year: 2026
+    doi: "10.5281/zenodo.22760809"
+  - type: article
+    title: "The Bridge Operator as an Open Relational Quantum Clock and Cosmological Wilson Loop"
+    authors:
+      - family-names: Fernandes
+        given-names: Luan Borges
+    year: 2026
+    doi: "10.5281/zenodo.23019172"
+  - type: software
+    title: "Software Core Unified Gravity Framework (v2.1)"
+    authors:
+      - family-names: Fernandes
+        given-names: Luan Borges
+    year: 2026
+    doi: "10.5281/zenodo.22695598"

@@ -1,0 +1,52 @@
+{
+  "title": "The Causal Bridge Operator as an Open Relational Quantum Clock: From Double-Slit Memory to Non-Markovian Cosmic Horizon Dynamics and Critical Acceleration",
+  "description": "<p>This official research deposit presents the comprehensive theoretical formulation of the <b>Causal Bridge Operator $\\mathcal{B}(H_t) \\in U(1)$</b>, establishing its unified role across quantum foundations, relational time, and non-Markovian cosmological dynamics, authored by Luan Borges Fernandes (Project Omega).</p><p><b>1. Quantum Foundations Genesis:</b> Originating from path-dependent quantum interference in the double-slit experiment (deposited under DOI 10.5281/zenodo.22728568), the Bridge Operator maps the causal history monoid $\\mathcal{H}$ to the compact Lie group $U(1)$, describing environmental memory retention and fringe visibility modulations.</p><p><b>2. Open Relational Quantum Clock Formulation:</b> In background-independent gravitational frameworks where absolute coordinate time is absent ($\\hat{\\mathcal{H}}_{\\text{total}}|\\Psi\\rangle = 0$), the Bridge Operator operates as an <b>autonomous open relational quantum clock</b> (synthesizing Page & Wootters 1983 with Erker et al. 2017). The unitary phase angle $\\theta(t) = \\Gamma(H_t) / \\hbar_\\Omega \\pmod{2\\pi}$ serves as an internal clock pointer on the compact dial $S^1$. Rather than an isolated, reversible Hamiltonian clock, it couples to the cosmological Gibbons-Hawking horizon bath via the fading memory kernel $e^{-H_0(t-s)}$, providing the thermodynamic irreversibility strictly required for continuous clock operation.</p><p><b>3. Cosmic Horizon Holonomy & Critical Acceleration Scale:</b> The unique horizon kinematic capacity is dimensionally fixed as $\\hbar_\\Omega \\equiv c^2 H_0$ ($[L]^2 [T]^{-3}$). Under the Orbital Bipartition Theorem, the secular holonomic phase deficit across closed orbits is analytically derived as $\\Delta\\phi_{\\text{hol}} = -(\\pi/c)^2$. Evaluating the Wilson loop circulation of the Levi-Civita acceleration 1-form $\\mathbf{A}_\\Omega = \\mathbf{a}/c^2$ around the Cauchy apparent horizon equatorial circle $S^1$ ($L_H = 2\\pi c/H_0$) yields the exact critical acceleration scale $\\mathbf{a_* \\equiv c H_0 / (2\\pi) \\approx 1.08\\text{--}1.13 \\times 10^{-10}\\text{ m/s}^2}$ from pure geometry, resolving the origin of the MOND crossover scale (with observational calibration matching Paper 3B).</p><p><b>4. Covariant Conservation & Software:</b> The modified Einstein equations satisfy covariant conservation $\\nabla^\\mu \\Theta_{\\mu\\nu} \\equiv 0$ with universal coupling $\\alpha_\\Omega = c / (4G)$. Includes the verified $\\mathcal{O}(N)$ Python reference implementation (<code>bridge_operator.py</code>) and unit test suite passing with machine precision ($||\\mathcal{B}| - 1| < 10^{-16}$).</p>",
+  "upload_type": "publication",
+  "publication_type": "monograph",
+  "creators": [
+    {
+      "name": "Fernandes, Luan Borges",
+      "affiliation": "Project Omega / Ocean Systems Research Division, Guarulhos, SP, Brazil",
+      "orcid": ""
+    }
+  ],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "Quantum Foundations",
+    "Relational Quantum Clocks",
+    "Page-Wootters Mechanism",
+    "Autonomous Quantum Clocks",
+    "Open Quantum Systems",
+    "Non-Markovian Dynamics",
+    "Bridge Operator",
+    "Cosmological Horizons",
+    "Gibbons-Hawking Bath",
+    "Wilson Holonomy",
+    "Modified Newtonian Dynamics",
+    "Cosmological Acceleration",
+    "Project Omega"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22728568",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.21728897",
+      "relation": "isVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.22727763",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.22698535",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

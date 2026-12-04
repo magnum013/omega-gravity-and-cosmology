@@ -1,0 +1,38 @@
+name: Gravity & Cosmology Audit CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify-gravity-cosmology:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Audit DOI #10 (SPARC 153-Galaxy Bayesian Selection)
+        working-directory: 01_sparc_bayesian_replication
+        run: python reproduce_sparc_audit.py
+
+      - name: Audit DOI #12 (Bridge Operator Quantum Clock Holonomy)
+        working-directory: 04_quantum_clock_wilson_loop
+        run: python test_holonomy_reproducibility.py
+
+      - name: Audit DOI #1 (Harmonic Tidal Damper v3.5 — W1 & Theorem D.3)
+        run: |
+          python 05_harmonic_tidal_damper_v35/01_w1_hcn_benford_exact.py
+          python 05_harmonic_tidal_damper_v35/02_teorema_d3_fisher_ks_controls.py
