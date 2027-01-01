@@ -33,7 +33,13 @@ This repository hosts the gravitational, astrophysical, cosmological, and effect
 ## Open Limits & Unfavorable Regimes (Explicit Disclosure)
 
 * **SPARC 2-Parameter NFW Comparison (`01_sparc_bayesian_replication/`):** While 1-parameter RAR wins against 3-parameter NFW ($k=459$) across all $\sigma_{\mathrm{int}}$, against 2-parameter restricted NFW ($k=306$, fixed $\Upsilon_* = 0.50$) **NFW is statistically favored** at $\sigma_{\mathrm{int}} = 8.8\ \mathrm{km/s}$ ($\Delta\mathrm{BIC} = -325.27$) and $10.0\ \mathrm{km/s}$ ($\Delta\mathrm{BIC} = -48.60$).
-* **High-$z$ Blind Disk Sample ($N = 10$ ALMA/JWST galaxies, $z \in [2.54, 9.11]$, $50$ radial points; `04_quantum_clock_wilson_loop/src/test_2_1_highz_a0_evolution.py`):** Naive $a_0(z) \propto H(z)$ without environmental screening gives $\chi^2 = 173.93$, performing worse than constant-$a_0$ MOND ($\chi^2 = 156.86$), notably on *The Wolfe Disk* ($\chi^2 = 63.91$ vs. $21.74$) and *AzTEC-1* ($\chi^2 = 15.24$ vs. $9.29$). Including environmental EFE screening yields $\chi^2 = 154.62$ ($\Delta\chi^2 = +2.24$ over constant-$a_0$ MOND — statistically indecisive at current error bars). Additionally, Lyman-$\alpha$ $P_{1\mathrm{D}}$ evaluations (`14`/`15`) use FGPA approximations and await full baryonic hydrodynamics.
+* **High-$z$ Blind Disk Sample ($N = 10$ ALMA/JWST galaxies, $z \in [2.54, 9.11]$, $50$ radial points; `04_quantum_clock_wilson_loop/src/test_2_1_highz_a0_evolution.py`):** Four-way comparison on the bundled CSVs (`04_quantum_clock_wilson_loop/data/`):
+  * MOND without EFE ($a_0$ const): **$\chi^2 = 156.86$** ($\chi^2/N = 3.14$)
+  * MOND with EFE ($a_0$ const): **$\chi^2 = 222.51$** ($\chi^2/N = 4.45$)
+  * Naive $\Omega$ without screening ($a_0(z) \propto H(z)$): **$\chi^2 = 173.93$** ($\chi^2/N = 3.48$ — **17.07 units worse** than MOND without EFE, notably on *The Wolfe Disk* $63.91$ vs. $21.74$ and *AzTEC-1* $23.68$ vs. $9.29$)
+  * $\Omega$ with EFE screening: **$\chi^2 = 154.62$** ($\chi^2/N = 3.09$)
+  * **Two explicit caveats:** (1) across all 50 points, **every model yields $\chi^2/N > 3$** under nominal uncertainties; (2) the three non-zero environmental halo masses (`AzTEC-1`: $2.0\times 10^{13}\,M_\odot$ at $40\text{ kpc}$, Tadaki et al. 2018; `The-Wolfe-Disk`: $3.5\times 10^{13}\,M_\odot$ at $28\text{ kpc}$, Neeleman et al. 2020; `A1689B11`: $1.5\times 10^{13}\,M_\odot$ at $35\text{ kpc}$, Yuan et al. 2017) are **literature-motivated estimates coded by hand in the script, not pre-registered prior to evaluating $\chi^2$**.
+* **Lyman-$\alpha$ $P_{1\mathrm{D}}$ (`02_a0_horizon_and_unified_core/`):** Evaluations (`14`/`15`) use FGPA approximations and await full baryonic hydrodynamics.
 
 ---
 

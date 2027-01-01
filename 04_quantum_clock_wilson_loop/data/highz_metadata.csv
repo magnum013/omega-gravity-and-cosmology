@@ -1,0 +1,11 @@
+Name,Survey,Redshift,M_bar_Msun,R_eff_kpc,V_obs_kms,V_err_kms,Tracer,Reference,N_points
+REBELS-25,JWST/ALMA High-z,7.31,15000000000.0,2.0,370.0,50.0,[C II] 158um,"Rowland et al. (2024), Nature",5
+REBELS-12,JWST/ALMA High-z,7.35,25000000000.0,2.5,240.0,45.0,[C II] 158um,Bouwens (2022); Fudamoto (2022),5
+REBELS-38,JWST/ALMA High-z,6.58,22000000000.0,2.1,230.0,40.0,[C II] 158um,Rowland et al. (2024),5
+HZ4,JWST/ALMA High-z,5.54,16000000000.0,2.0,210.0,30.0,[C II] 158um,Capak (2015); Smit (2018),5
+COSMOS-24108,JWST/ALMA High-z,4.57,38000000000.0,2.4,245.0,35.0,[C II] / JWST SED,Smit (2018); Roman (2023),5
+BRI-1335-0417,JWST/ALMA High-z,4.41,63000000000.0,3.2,290.0,35.0,[C II] spiral arms,"Tsukui & Iguchi (2021), Science",5
+AzTEC-1,JWST/ALMA High-z,4.34,140000000000.0,3.5,330.0,40.0,CO / [C II],"Tadaki et al. (2018), Nature",5
+The-Wolfe-Disk,JWST/ALMA High-z,4.26,103000000000.0,5.9,272.0,15.0,[C II] cold disk,"Neeleman et al. (2020), Nature",5
+MACS1149-JD1,JWST/ALMA High-z,9.11,1200000000.0,0.8,105.0,30.0,[O III] 88um,Hashimoto (2018); Tokuoka (2022),5
+A1689B11,JWST/ALMA High-z,2.54,15000000000.0,2.3,195.0,25.0,H-alpha / Lensed,"Yuan et al. (2017), ApJ",5

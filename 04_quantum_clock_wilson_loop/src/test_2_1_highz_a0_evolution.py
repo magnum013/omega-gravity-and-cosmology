@@ -47,9 +47,9 @@ def run_test_2_1_with_screening():
     print("PAPER 3B — TESTE 2.1 COMPLETO: EVOLUCAO DE a0 COM REDSHIFT & SCREENING AMBIENTAL")
     print("=" * 95)
 
-    root_omega = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-    data_path = os.path.join(root_omega, "paper_1b_sbaf", "data", "standardized", "highz_jwst_standardized.csv")
-    meta_path = os.path.join(root_omega, "paper_1b_sbaf", "data", "raw", "jwst", "highz_metadata.csv")
+    local_data_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data"))
+    data_path = os.path.join(local_data_dir, "highz_jwst_standardized.csv")
+    meta_path = os.path.join(local_data_dir, "highz_metadata.csv")
 
     df_data = pd.read_csv(data_path)
     df_meta = pd.read_csv(meta_path).set_index("Name")
